@@ -9,7 +9,7 @@ Curitiba, PR, Brazil • [LinkedIn](https://www.linkedin.com/in/georges-guy-gust
 
 Software Engineer with a strong background in **Python, backend architecture, data extraction, and systems integration**, expanding into **AI Engineering and RAG systems**.
 
-Experienced in architecting RESTful APIs with Django and Django REST Framework, implementing database-level data isolation (PostgreSQL Row-Level Security), and building resilient backend architectures. Proven hands-on experience developing **web scrapers and crawlers** for automated data extraction, document intake, and structured processing pipelines.
+Experienced in architecting RESTful APIs with Django and Django REST Framework, and building resilient backend architectures. Proven hands-on experience developing **web scrapers and crawlers** for automated data extraction, document intake, and structured processing pipelines.
 
 On the AI Engineering side, focuses on building practical, reliable LLM-powered applications: **end-to-end RAG architecture, semantic document processing, and bridging generative AI workflows with scalable backend infrastructure**.
 
@@ -20,8 +20,7 @@ On the AI Engineering side, focuses on building practical, reliable LLM-powered 
 ```text
 ┌────────────────────────────────────────────────────────────────────────┐
 │ BACKEND & SYSTEMS ARCHITECTURE                                         │
-│ • Clean Architecture (Python, Django, DRF)                             │
-│ • Multi-Tenancy & Data Isolation (PostgreSQL Row-Level Security)       │
+│ • Clean Architecture (Python, Django, DRF)                             │   │
 │ • RESTful API Design                                                   │
 │ • Asynchronous Task Queues & Background Workers (Celery, Redis)        │
 │ • Containerization & Environment Parity (Docker, Docker Compose, Linux)│
