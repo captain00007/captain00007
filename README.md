@@ -7,7 +7,7 @@ Curitiba, PR, Brazil • [LinkedIn](https://www.linkedin.com/in/georges-guy-gust
 
 ### 💼 Engineering Overview
 
-Software Engineer with a strong background in **Python, backend architecture, data extraction, and systems integration**, expanding into **AI Engineering and RAG systems**.
+Software Engineer with a strong background in **Backend architecture with Python, Django/DRF, data extraction, and systems integration**, expanding into **AI Engineering and RAG systems**.
 
 Experienced in architecting RESTful APIs with Django and Django REST Framework, and building resilient backend architectures. Proven hands-on experience developing **web scrapers and crawlers** for automated data extraction, document intake, and structured processing pipelines.
 
